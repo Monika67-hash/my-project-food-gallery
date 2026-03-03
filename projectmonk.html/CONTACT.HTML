@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <div>
+    <h1>ACCOUNT</h1>
+    <h1 class="cross"><a href="project.html"></a></h1>
+    </div>
+    <form id="signuoform">
+        
+<fieldset>
+<input  type="text" placeholder="EMAIL*"> <br>
+<input type="password" id="password" placeholder="Enter password">
+<button id="some" onclick="checkPassword()">Login</button>
+<p id="message"></p>
+<p class="hey">NEW TO PAKWAVES</H7> <br>
+  <button><a href="create.html">CREATE ACCOUNT</a></button>
+
+        </fieldset>
+    </form>
+    <script>
+   
+function checkPassword() {
+  const correctPassword = "12345";   // Set your correct password
+  const userPassword = document.getElementById("password").value;
+
+  if (userPassword === correctPassword) {
+    document.getElementById("message").textContent = "Login Successful!";
+  }
+  else if(userPassword===correctPassword){ 
+     }
+  
+  
+  else {
+    document.getElementById("message").textContent = "Wrong Password!";
+  }
+}
+
+
+    </script>
+</body>
+</html>

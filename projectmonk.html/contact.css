@@ -1,0 +1,60 @@
+body{ 
+    margin: 50px;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+div{ justify-content: center; border-radius: 20px;
+}
+h1{ 
+    margin-left: 40%;
+    margin-top: 20px;
+    display: inline;
+}
+.cross{ margin-left: 50px;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+text-decoration: none;}
+
+form{
+    justify-content: center;
+    display: flex;
+}
+fieldset{
+    font-size: larger;
+    height: 500px;
+    width: 400px;
+    margin: 50px;
+    padding: 10PX;
+    background-color: white;
+    border-radius: 20px
+
+}
+input{
+    margin-left: 13%;
+    margin-right: 30%;
+    padding: 10px;
+    margin-top: 20px;
+    gap: 20px;
+    font-size: x-large;}
+    p{
+        font-size: large;
+        margin-left: 15%;
+        margin-right: 30%;
+        margin-top: 20px;
+    }
+    button{
+        font-size:larger;
+        background-color: #4e73df;
+        margin-top: 20px;
+
+    }
+    .hey3{ margin-left: 15%;
+        margin-right: 30%;
+        margin-top: 20px;
+        font-size: 25px;
+
+    }
+#some{
+    margin-left: 70px;
+}

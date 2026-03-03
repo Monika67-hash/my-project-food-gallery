@@ -1,0 +1,16 @@
+h1{ font-size: xx-large;
+color: yellowgreen;
+text-decoration:underline;
+}
+p{
+    font-size: large;
+    font-style: initial;
+}
+h2{ font-size:xx-large ;
+    color: yellowgreen;
+    text-decoration: underline;
+}
+.font{ 
+    font-size: x-large;
+    font-style:BOLD;
+}
